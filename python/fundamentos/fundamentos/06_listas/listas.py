@@ -142,16 +142,17 @@ print(frozen) #Imprime: ['Elsa', 'Anna']
 # Algunos métodos comunes para las listas son:
 
 listaPeliculas = ["Real Steel", "JJK0", "Ted"]
-# Añade un valor a tu lista
-listaPeliculas.append("Megamind")
-# Elimina un valor de la lista
-listaPeliculas.pop()
-print(listaPeliculas)
-
 # list.append(valor): añade un valor al final de la lista.
+listaPeliculas.append("Megamind")
+
 # list.pop(índice): elimina un valor en la posición dada. 
+peliculaEliminada = listaPeliculas.pop()
+print(peliculaEliminada)
 # Si no se pasa ningún parámetro, se eliminará el último valor en la lista.
-# list.index(valor): devuelve el índice (posición) 
+
+# list.index(valor): devuelve el índice (posición)
+listaPeliculas.index("")
+
 # del valor dado si existe en la lista y genera un error si no existe.
 # list.reverse(): invierte el orden de los elementos, en su lugar.*
 # list.sort(): ordena los elementos de menor a mayor, o alfabéticamente para cadenas.

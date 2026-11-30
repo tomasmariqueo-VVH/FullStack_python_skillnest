@@ -1,6 +1,13 @@
-listaPeliculas = ["Real Steel", "JJK0", "Ted"]
-# Añade un valor a tu lista
-listaPeliculas.append("Megamind")
-# Elimina un valor de la lista
-listaPeliculas.pop()
-print(listaPeliculas)
+# 3. Imprime "Hola 156!" con el número en una variable
+#    a) Usando comas
+#    b) Usando + (esto podría dar error si no conviertes el número a str)
+# ---------------------------------------------------------------
+numero = 156
+
+# a) Usando comas
+print("Hola", numero)
+
+
+# b) Usando +
+print("Hola" +' '+ str(numero))
+# BONUS: Corrige el error con conversión de tipos si aparece.

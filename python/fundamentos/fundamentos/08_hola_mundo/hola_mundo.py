@@ -17,11 +17,11 @@ nombre = "Valeria"
 
 
 # a) Usando comas
-print("Hola", nombre)
+print("Hola,", nombre)
 
 
 # b) Usando +
-print("Hola " + nombre)
+print("Hola," + nombre)
 
 
 # 3. Imprime "Hola 156!" con el número en una variable

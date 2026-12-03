@@ -1,11 +1,16 @@
-#Desafío extra:
-# Crear una lista con las letras separadas de la palabra "Parangaricutirimicuaro"
-# Crear 4 variables con palabras utilizando las letras de esta lista. (Utilizando posiciones). 
-# Uniendola en una frase final.
+# 3. Calculadora de Descuentos
+# Solicita el precio de un producto y la cantidad comprada. 
+# Si el total supera los $100, aplica un 15% de descuento. 
+# Muestra el subtotal, el descuento aplicado y el total final.
 
-lista = ["p","a","r","a","n","g","a","r","i","c","u","t","i","r","i","m","i","c","u","a","r","o"]
-palabra1 = lista[0].upper() + lista[21] + lista[2] + lista[11] + lista[21] + lista[4]
-palabra2 = lista[0].upper() + lista[1] + lista[4]
-palabra3 = lista[11].upper() + lista[21] + lista[15] + lista[1] + lista[2]
-palabra4 = lista[9].upper() + lista[21] + lista[15] + lista[10] + lista[4]
-print(f"Fuí a {palabra3} mis llaves para comprar {palabra2} pero ví que se cayó el {palabra1}, algo {palabra4}")
+cantidad = int(input("Ingrese la cantidad: "))
+precio = 20
+subtotal = cantidad * precio
+descuento = int(subtotal * 0.15)
+total = subtotal - descuento
+
+if subtotal >= 100:
+    print(f"""El subtotal es de: {subtotal} pesos, el descuento aplicado es de: 
+    {descuento}% y el total final es: {total}""")
+else:
+    print(f"""El total es de: {subtotal}""")

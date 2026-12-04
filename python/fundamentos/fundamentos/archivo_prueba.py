@@ -1,11 +1,24 @@
-# 2. Verificador de Edad y Acceso
-# Pide al usuario su año de nacimiento. Calcula su edad y muestra si es mayor de edad (18+). 
-# Si tiene menos de 18, indica cuántos años le faltan para la mayoría de edad.
+categorias_permitidas = ("estudiante", "expositor")
 
-fechaNacimiento = int(input("Ingrese su año de nacimiento: "))
-edad = 2026 - fechaNacimiento
-edadFaltante = 18 - edad
-if edad >= 18:
-    print(f"La edad es de {edad}, aprovado.")
+datos = {
+    "nombre": input("Ingrese su nombre: ").strip(),
+    "edad": int(input("Ingrese su edad: ")),
+    "categoria": input("Ingrese su categoría (estudiante/expositor): ").strip().lower(),
+    "inscripcion": input("¿Tiene inscripción? (si/no): ").strip().lower(),
+    "codigo": input("Ingrese su código: ").strip(),
+}
+
+if datos["edad"] < 15 or datos["edad"] > 99:
+    print("Acceso denegado: la edad debe estar entre 15 y 99 años.")
+elif datos["categoria"] not in categorias_permitidas:
+    print("Acceso denegado: categoría no permitida.")
+elif datos["inscripcion"] != "si":
+    print("Acceso denegado: debe contar con inscripción ('si').")
+elif (
+    len(datos["codigo"]) != 6
+    or not datos["codigo"].isalnum()
+    or datos["codigo"][:2] != "LV"
+):
+    print("Acceso denegado: el código debe tener 6 caracteres alfanuméricos e iniciar con 'LV'.")
 else:
-    print(f"La edad es de {edad}, faltan {edadFaltante} años para los 18.")
+    print(f"Acceso autorizado: {datos['nombre']}.")
